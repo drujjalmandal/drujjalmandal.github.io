@@ -18,5 +18,5 @@ main:
   - title: "CV"
     url: /cv/
     
-  - title: "My Bookshelf"
-    url: /bookshelf/
+  #- title: "My Bookshelf"
+    #url: /bookshelf/
