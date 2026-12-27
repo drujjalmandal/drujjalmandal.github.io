@@ -167,10 +167,10 @@ the C program for enhancement of its execution speed.
   </div>
   <div class="publication-details">
     <font size="4">
-      <a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12631/2670935/On-the-Born-series-methods-for-solving-inhomogeneous-Helmholtz-equation/10.1117/12.2670935.full" style="text-decoration: none;">
+      <a href="https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12631/2670933/Estimation-of-photoacoustic-spectra-for-normal-and-pathological-red-blood/10.1117/12.2670933.full" style="text-decoration: none;">
         <span style="color: #191717;">
           <strong>
-            On the Born series methods for solving inhomogeneous Helmholtz equation in biomedical photoacoustics 
+            Estimation of photoacoustic spectra for normal and pathological red blood cells using a modified Green’s function approach 
           </strong>
         </span>
       </a>
@@ -183,26 +183,13 @@ the C program for enhancement of its execution speed.
     <br>
     <font size="3" style="font-family: 'Font', Calibri;">
       <a style="text-decoration: none;">
-        <span style="color: #B2533E;"> Proc. SPIE 12631, Opto-Acoustic Methods and Applications in Biophotonics VI, 126310W (11 August 2023) </span>
+        <span style="color: #B2533E;"> Proc. SPIE 12631, Opto-Acoustic Methods and Applications in Biophotonics VI, 1263109 (11 August 2023) </span>
       </a>
     </font>
     <br>
     <font size="3">
       <span style="color: gray;">
-        The Born series methods, namely, traditional Born series (TBS) and convergent Born series (CBS), have
-been recently implemented to numerically solve the time-independent photoacoustic (PA) wave equation
-for an acoustically inhomogeneous source. The TBS algorithm diverges when the sound-speed mismatch is
->20%, however, the CBS technique provides faithful result even beyond this limit. These protocols are iterative
-in nature and computationally expensive. Currently, MATLAB-based implementations are available to study
-PA emission from a single source mimicking a cell. However, efficient numerical implementation strategy is
-further needed particularly to calculate PA field from a tissue. Therefore, to develop insights, uniprocessorbased C codes were realized for these schemes. The PA field (in 2D) was computed at a distance 35 µm from a
-source (a light absorbing disc of radius 7.5 µm) over a frequency range from 7.32 to 512 MHz with a resolution
-of 7.32 MHz. The sound-speed within the source region was varied from vs = 1200, 1500 and 1800 m/s, but the
-same quantity for the ambient medium was fixed to v f = 1500 m/s. The C program was found to be at least 10
-times slower than the corresponding MATLAB program. It may be because MATLAB inherently implements
-parallel computing while evaluating the forward and backward fast Fourier transforms (FFTs) associated with
-the Born series approaches. Multiprocessor-based FFTs and parallel nested loops are being incorporated into
-the C program for enhancement of its execution speed.
+        The frequency domain Optoacoustic (OA) wave equation is inherently inhomogeneous. The first inhomogeneous term arises because of the OA effect (i.e., conversion of optical energy into acoustical energy). The second term appears due to sound-speed mismatch between the source and the ambient medium. The conventional Green’s function method works well in absence of the second term (i.e., acoustically homogeneous source). Recently, it has been shown that a Modified Green’s Function (MGF) approach provides faithful solution to the OA wave equation for an acoustically inhomogeneous source. Herein, we employ the MGF technique for accurate estimation of the OA spectra for normal and pathological red blood cells (RBCs). The shapes in 2D mimicking normal RBC, stomatocyte and echinocyte (with six equidistant identical spicules) were simulated (with constant area ≈ 16.5 μm2 ) and subsequently, the OA spectra were computed over 10- 1000 MHz by evaluating the integral equation employing the Monte Carlo integration method. The OA spectrum for an equivalent disc was also calculated for comparison. The sound-speed within the source region was taken as 1639 m/s and that of the surrounding medium was chosen as 1500 m/s. The first minimum of the OA spectra for disc and echinocyte appeared almost at the same location (440 MHz) when probed from an angle, θ=π/4 with respect to the axis of symmetry. The locations for the first minimum became 280 and 390 MHz, respectively for normal RBC and stomatocyte (for θ=π/4). These 0A spectral features may be useful for morphological characterization of normal and deformed RBCs.
       </span>
     </font>
   </div>
